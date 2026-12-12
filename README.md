@@ -1,5 +1,11 @@
 # LANTERNFALL — the dark fills in behind you
 
+![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)
+![rank](https://make.fun/badge/best-maze-game-20261212-1200/nayr66/best-maze-game-20261212-1200/rank.svg)
+![reward](https://make.fun/badge/best-maze-game-20261212-1200/nayr66/best-maze-game-20261212-1200/reward.svg)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-maze-game-20261212-1200
+
 A maze game about a map that forgets. You are the lantern keeper, descending
 through **24 named mazes** at **3 depths of dark** — **72 runs** in all —
 crossing **96 named chambers** to reach the dawn door before the darkness
